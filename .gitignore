@@ -11,7 +11,9 @@ backend/*.egg-info/
 backend/dist/
 backend/build/
 backend/.env
-backend/.env.*
+backend/.env.local
+backend/.env.*.local
+!backend/.env.example
 
 # Node / frontend
 frontend/node_modules/
@@ -20,7 +22,9 @@ frontend/out/
 frontend/build/
 frontend/.vercel/
 frontend/.env
-frontend/.env.*
+frontend/.env.local
+frontend/.env.*.local
+!frontend/.env.example
 frontend/*.tsbuildinfo
 frontend/next-env.d.ts
 
